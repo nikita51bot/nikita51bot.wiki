@@ -30,6 +30,7 @@
 	* [id](#id--1)
 	* [name](#name)
 	* [uuid](#uuid)
+* [Пример файла конфигурации](#пример-файла-конфигурации)
 
 # Описание параметров конфигурации
 ### **version** ![required](https://www.iconsdb.com/icons/download/red/star-11-16.ico)
