@@ -119,8 +119,7 @@
 
 Указывает смещение текстуры по глубине относительно центра, чем больше значение, тем дальше анимация от игрока и наоборот. Принимает дробное число.
 
-![Desktop2024 05 27-22 04 37 01_2-ezgif com-video-to-gif-converter](https://github.com/nikita51bot/nikita51bot/assets/89354519/168cb895-2904-4468-aff8-a12b3eabd73d)
-
+![Desktop2024 05 27-22 04 37 01](https://github.com/nikita51bot/nikita51bot/assets/89354519/24f8cb5d-6fa4-4b17-af2c-7c06403c5452)
 
 ## Описание параметров объекта 'sound'
 ### `id` ![required](https://www.iconsdb.com/icons/download/red/star-11-16.ico)
