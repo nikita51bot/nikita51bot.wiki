@@ -9,7 +9,7 @@
 # Содержание
 * [Описание параметров конфигурации](#описание-параметров-конфигурации)
 	* [version](#version-)
-	* [priority](#priority-)
+	* [priority](#priority)
 	* [animation](#animation-)
 	* [override](#override)
 	* [blacklist](#blacklist)
